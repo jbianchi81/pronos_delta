@@ -126,6 +126,7 @@ def readAdjustAndPlotProno(plots_auxiliares = False, forecast_horizon : int = 4,
     train['Y_predictions'] = Y_predictions
 
     # The coefficients
+    print('Intercept: \n', lr.intercept_)
     print('Coefficients: \n', lr.coef_)
     # The mean squared error
     mse = mean_squared_error(Y_test, Y_predictions)
